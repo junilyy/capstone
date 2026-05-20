@@ -1,0 +1,4 @@
+completed in 47.0s
+batch_sizes=[1, 2, 4, 8, 16]
+warmup=20 repeat=50
+errors=0

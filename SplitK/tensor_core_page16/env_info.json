@@ -1,0 +1,31 @@
+{
+  "python": "/root/venv/bin/python",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "flashinfer_file": "/root/flashinfer/flashinfer/__init__.py",
+  "flashinfer_version": "0.6.7",
+  "flashinfer_git_commit": "493ad0a57d40e637f3fafb615930c8dceca071f2",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "gpu_capability": [
+    8,
+    6
+  ],
+  "gpu_sm_count": 82,
+  "page_size": 16,
+  "batch_sizes": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "kv_lengths": "128..8192 step 128",
+  "target_split_k": "1..10",
+  "num_qo_heads": 32,
+  "num_kv_heads": 8,
+  "head_dim": 128,
+  "dtype": "float16",
+  "warmup": 20,
+  "repeat": 50,
+  "workspace_mb": 512
+}
